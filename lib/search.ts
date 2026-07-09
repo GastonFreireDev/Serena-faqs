@@ -24,6 +24,7 @@ const SYNONYMS: Record<string, string> = {
   caro: "precio", cara: "precio", barato: "precio", barata: "precio",
   turno: "cita", reservar: "reserva", agendar: "reserva", agendo: "reserva",
   tatuaje: "micropigmentacion", tatuar: "micropigmentacion", tatuado: "micropigmentacion",
+  micro: "micropigmentacion",
   estacionamiento: "parking", auto: "parking", coche: "parking",
   cancelar: "reprogramar", anular: "reprogramar",
   arrepentir: "arrepiento", arrepenti: "arrepiento",
